@@ -20,3 +20,6 @@ artifacts/
 # artifacts/, needs a Ghidra project, and is unrelated to building or
 # debugging the rebuild.
 internal_tools/
+
+# Local AI planning specs & plans, kept local.
+docs/superpowers/
